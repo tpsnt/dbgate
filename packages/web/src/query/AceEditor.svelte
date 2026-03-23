@@ -75,6 +75,7 @@
   import 'ace-builds/src-noconflict/mode-xml';
   import 'ace-builds/src-noconflict/mode-html';
   import 'ace-builds/src-noconflict/mode-markdown';
+  import 'ace-builds/src-noconflict/mode-diff';
   import 'ace-builds/src-noconflict/ext-searchbox';
   import 'ace-builds/src-noconflict/ext-language_tools';
 

@@ -21,7 +21,7 @@
   export let dataEditorTypesBehaviour;
 
   let editor;
-  let syntaxMode = 'text';
+  let syntaxMode = 'diff';
 
   let textValue = stringifyCellValue(value, 'multilineEditorIntent', dataEditorTypesBehaviour).value;
 
@@ -89,6 +89,7 @@
             { value: 'json', label: 'JSON' },
             { value: 'html', label: 'HTML'},
             { value: 'xml', label: 'XML' },
+            { value: 'diff', label: _t('dataGrid.codeHighlighting.diff', { defaultMessage: 'DIFF' }) },
           ]}
         />
       </div>
