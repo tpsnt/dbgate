@@ -3,7 +3,7 @@
   "version": "7.0.0-alpha.1",
   "scripts": {
     "build": "yarn build:index && node build-tailwind.js && cross-env NODE_ENV=production rolldown -c rolldown.config.mjs",
-    "dev": "yarn build:index && node build-tailwind.js && cross-env API_URL=http://localhost:3000 rolldown -c rolldown.config.mjs -w",
+    "dev": "yarn build:index && node build-tailwind.js && cross-env API_URL=http://localhost:3002 rolldown -c rolldown.config.mjs -w",
     "start": "sirv public --port 5001",
     "validate": "svelte-check",
     "build:index": "node build-index.js",
