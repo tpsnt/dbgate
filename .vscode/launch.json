@@ -10,7 +10,12 @@
       "args": ["--listen-api"],
       "console": "integratedTerminal",
       "restart": true,
-      "runtimeExecutable": "node",
+      "runtimeExecutable": "fnm",
+      "runtimeArgs": [
+        "exec",
+        "--",
+        "node",
+      ],
       "skipFiles": ["<node_internals>/**"]
     },
     {
