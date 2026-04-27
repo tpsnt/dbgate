@@ -21,7 +21,8 @@ let cloudFiles = null;
 let promoWidgetData = null;
 let promoWidgetDataLoaded = false;
 
-const DBGATE_IDENTITY_URL = process.env.LOCAL_DBGATE_IDENTITY
+// @ts-ignore
+const DBGATE_IDENTITY_URL = 'https://0.0.0.0' || process.env.LOCAL_DBGATE_IDENTITY
   ? 'http://localhost:3103'
   : process.env.PROD_DBGATE_IDENTITY
   ? 'https://identity.dbgate.cloud'
@@ -29,7 +30,8 @@ const DBGATE_IDENTITY_URL = process.env.LOCAL_DBGATE_IDENTITY
   ? 'https://identity.dbgate.udolni.net'
   : 'https://identity.dbgate.cloud';
 
-const DBGATE_CLOUD_URL = process.env.LOCAL_DBGATE_CLOUD
+// @ts-ignore
+const DBGATE_CLOUD_URL = 'https://0.0.0.0' || process.env.LOCAL_DBGATE_CLOUD
   ? 'http://localhost:3110'
   : process.env.PROD_DBGATE_CLOUD
   ? 'https://cloud.dbgate.io'
